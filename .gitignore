@@ -66,3 +66,8 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+02_12/main.dSYM/Contents/Resources/Relocations/aarch64/main.yml
+02_12/main.dSYM/Contents/Resources/DWARF/main
+02_12/main.dSYM/Contents/Info.plist
+02_12/main
+.vscode/tasks.json
